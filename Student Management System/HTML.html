@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+<form>
+     <div id="mainDiv">
+      <h1 style="text-align: center;">Student Management System</h1>
+      <label>Enter Student Details:</label>
+      
+      <br><br><label><b>Name:</b></label><br>
+      <input type="text" id="name" value="" placeholder="Enter student name">
+      
+      <br><br><label><b>Age:</b></label><br>
+      <input type="text" id="age" value="" placeholder="Enter student age">
+      
+      <br><br><label><b>Marks (comma-separated):</b></label><br>
+      <input type="text" id="marks" value="" placeholder="Enter marks (e.g. 85,90,78)">
+    
+      <button type="button" onclick="addStudent()">Add Student</button>
+      <button type="button"  onclick="displayStudents()">Display Students</button>
+      <button type="button" onclick="calculateAverage()">Calculate Average</button>
+      <br><br>
+      <h1 style="text-align: center;">Student List</h1>
+      <br><br>
+      <div id="outDiv">
+         <p id="output">No students added yet</p>
+
+
+      </div>
+      </div>
+
+      </form>
+
+
+
+    <script src="JS.js"></script>
+</body>
+</html>
